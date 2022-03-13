@@ -3,6 +3,7 @@ Welcome to the helium miner documentation wiki!
 The following is a collection of my experiences with working with different helium miners. There's quite a few different manufactures of hotspots out there so feel free to contribute or request a specific model. [Github](https://github.com/helium-support/helium-miner-documentation/issues/new) | [Email](mailto:helium-troubleshooting@protonmail.com)
 
 * [Helium Applications](Helium-Applications)
+* [Tools](Tools-and-Apps)
 * [Optimize your Helium Miner (All Manufactures)](Optimizing-your-Helium-miner-performance)
   * [Restart Lora Packet Forwarding](Restarting-Lora-packet-forwarding)
   * [Increasing max connections](Increase-Maximum-Connections)
