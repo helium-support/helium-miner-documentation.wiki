@@ -1,0 +1,1 @@
+* [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) - Useful for connecting through SSH or Serial connections for most hotspots
