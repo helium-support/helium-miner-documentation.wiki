@@ -1,4 +1,5 @@
 * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) - Useful for connecting through SSH or Serial connections for most hotspots
+* [PortChecker](https://portchecker.co/) - Validate you have sucessfully opened port 44158 on your router
 * [Helium Miner Log Analyzer](https://github.com/inigoflores/helium-miner-log-analyzer) Great tool for analyzing your logs 
     * Example Output:
     ```
