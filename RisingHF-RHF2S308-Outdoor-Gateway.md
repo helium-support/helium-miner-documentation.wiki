@@ -4,4 +4,4 @@
 * Web Interface
 * SSH
 * Wifi
-* [Troubleshooting](Troubleshooting)
+* [Troubleshooting](RHF2S308-Troubleshooting)
