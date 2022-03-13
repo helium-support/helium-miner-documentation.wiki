@@ -7,6 +7,7 @@ The following is a collection of my experiences with working with different heli
   * [Restart Lora Packet Forwarding](Restarting-Lora-packet-forwarding)
   * [Increasing max connections](Increase-Maximum-Connections)
 * [RHF2S308 - RisingHF Outdoor Gateway](RisingHF-RHF2S308-Outdoor-Gateway)
+  * [Manuals/Instructions](RHF2S308-Manuals)
   * [Fast Sync](RHF2S308----Fast-Sync)
   * [Web Interface](RHF2S308-Enable-Web-Dashboard)
   * [SSH](RHF2S308-Enable-SSH)
