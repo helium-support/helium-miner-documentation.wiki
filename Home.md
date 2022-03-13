@@ -24,3 +24,4 @@ The following is a collection of my experiences with working with different heli
 
 * UG65 - Milesight IoT Gateway
   * [Fast Sync](UG65-Fast-Sync)
+  * [Help/FAQs](https://denniscrawford.com/2022/02/milesight-ug65-configuration-frequently-asked-questions-faq/)
