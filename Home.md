@@ -1,6 +1,6 @@
 Welcome to the helium miner documentation wiki!
 
-
+* [Optimize your Helium Miner (All Manufactures)](Optimizing-your-Helium-miner-performance)
 * [RHF2S308 - RisingHF Outdoor Gateway](RisingHF-RHF2S308-Outdoor-Gateway)
   * Fast Sync
   * [Web Interface](RHF2S308-Enable-Web-Dashboard)
