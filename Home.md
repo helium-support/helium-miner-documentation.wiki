@@ -7,6 +7,7 @@ Welcome to the helium miner documentation wiki!
   * Web Interface
   * SSH
   * Wifi
+  * Troubleshooting
 * UG65 - Milesight IoT Gateway
   * Onboarding
   * Fast Sync
