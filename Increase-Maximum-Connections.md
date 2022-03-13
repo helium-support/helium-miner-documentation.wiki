@@ -1,6 +1,8 @@
 # Theory (Experimental and Unconfirmed)
 Increase the max inbound and gossip connections should decrease dropped/failed witnesses. May increase bandwidth usage
 
+> Changes will be removed upon upgrading of the helium docker image!
+
 1. `docker exec -it miner sh`
 1. `vi config/sys.config`
 1. `/max_inbound`
