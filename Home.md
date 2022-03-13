@@ -4,9 +4,13 @@ The following is a collection of my experiences with working with different heli
 
 * [Helium Applications](Helium-Applications)
 * [Tools](Tools-and-Apps)
+
+
 * [Optimize your Helium Miner (All Manufactures)](Optimizing-your-Helium-miner-performance)
   * [Restart Lora Packet Forwarding](Restarting-Lora-packet-forwarding)
   * [Increasing max connections](Increase-Maximum-Connections)
+
+
 * [RHF2S308 - RisingHF Outdoor Gateway](RisingHF-RHF2S308-Outdoor-Gateway)
   * [Manuals/Instructions](RHF2S308-Manuals)
   * [Fast Sync](RHF2S308----Fast-Sync)
@@ -16,5 +20,7 @@ The following is a collection of my experiences with working with different heli
   * [Troubleshooting](Troubleshooting)
   * Other Resources
     * [rhf2s308 experience](https://github.com/cuddlyconcretepangolin/rhf2s308_experience) (Shell Access | SSH | Web Interface | Wifi | Frozen Sync)
+
+
 * UG65 - Milesight IoT Gateway
   * [Fast Sync](UG65-Fast-Sync)
