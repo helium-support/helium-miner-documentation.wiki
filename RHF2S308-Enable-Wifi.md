@@ -17,7 +17,7 @@ systemctl disable wpa_supplicant
 systemctl mask wpa_supplicant
 ```
 
-Next: Edit wpa_supplicant.conf 
+1. Edit wpa_supplicant.conf 
 1. `sudo vi /etc/wpa_supplicant/wpa_supplicant.conf`
 1. Type 'i' to start insert mode
 1. Move your cursor to the end of the file using your arrow keys
