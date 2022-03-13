@@ -5,7 +5,7 @@ Welcome to the helium miner documentation wiki!
   * Onboarding
   * Fast Sync
   * Web Interface
-  * SSH
+  * [SSH](RHF2S308-Enable-SSH)
   * Wifi
   * [Troubleshooting](Troubleshooting)
   * Other Resources
