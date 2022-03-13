@@ -1,6 +1,6 @@
 * Managing/Monitoring 
   * Web
-      * Helium Explorer - The official helium platform. 
+      * [Helium Explorer](https://explorer.helium.com) - The official helium platform. 
          * At best an hour+ behind real-time!
       * [Hotspotty](https://hotspotty.net/) - Great for closer to real-time diagnostics and planning 
          * Some features require a linked Discord account
