@@ -1,4 +1,10 @@
-All commands are done on the miner through a terminal emulator (ie. PuTTY) using the serial port
+# Purpose
+To enable and allow SSH connections to the miner. Allows you to connect to the miner with it's IP instead of the diagnostic serial connection
+
+***
+
+
+Note: All commands are done on the miner through a terminal emulator (ie. PuTTY) using the serial port
 
 ## Manually
 ```
@@ -15,7 +21,7 @@ sudo openssh
     1. On next boot you should be able to SSH into the miner using it's IP
 
 
-### Example rc.local
+### rc.local Example
 ```
 #!/bin/sh -e
 #
