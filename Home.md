@@ -1,5 +1,6 @@
 Welcome to the helium miner documentation wiki!
 
+* [Helium Applications](Helium-Applications)
 * [Optimize your Helium Miner (All Manufactures)](Optimizing-your-Helium-miner-performance)
   * [Restart Lora Packet Forwarding](Restarting-Lora-packet-forwarding)
   * [Increasing max connections](Increase-Maximum-Connections)
