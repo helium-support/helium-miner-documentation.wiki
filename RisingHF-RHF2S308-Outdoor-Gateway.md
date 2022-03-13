@@ -1,4 +1,5 @@
 # Index
+* [Manuals/Instructions](RHF2S308-Manuals)
 * [Fast Sync](RHF2S308----Fast-Sync)
 * [Web Interface](RHF2S308-Enable-Web-Dashboard)
 * [SSH](RHF2S308-Enable-SSH)
