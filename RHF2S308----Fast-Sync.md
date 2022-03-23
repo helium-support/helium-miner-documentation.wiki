@@ -30,3 +30,5 @@ sudo rm -fr /opt/helium/miner_data.bak
 ```
 
 That's it! Let your miner catch up to the latest block and you should be up and earning within the next couple of hours!
+
+[Source](https://discord.com/channels/869890064182837258/869890064287686765/939304867267223632)
